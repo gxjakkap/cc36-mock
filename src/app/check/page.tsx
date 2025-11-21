@@ -20,10 +20,10 @@ function ResultCheckPage() {
 
   const data = {
     fullname: "ห่านน้อย คอยรัก",
-    email: "hannoi@comcamp.io"
-  }
-  const isError = false
-  let isPending = false
+    email: "hannoi@comcamp.io",
+  };
+  const isError = false;
+  let isPending = false;
 
   if (isPending) {
     return (
@@ -93,17 +93,17 @@ function ResultCheckPage() {
 
       <div className="flex w-full max-w-full items-center justify-center pt-10">
         <div className="flex flex-col gap-y-2">
-          <Link href="/confirm?status=ineligible">
+          <Link href="/confirm/ineligible">
             <GradientButton className="flex gap-4 rounded-xl px-20 py-4">
               <SearchIcon /> <p>ตรวจสอบผลการคัดเลือก (ไม่ผ่าน)</p>
             </GradientButton>
           </Link>
-          <Link href="/confirm?status=reserved">
+          <Link href="/confirm/reserved">
             <GradientButton className="flex gap-4 rounded-xl px-20 py-4">
               <SearchIcon /> <p>ตรวจสอบผลการคัดเลือก (สำรอง)</p>
             </GradientButton>
           </Link>
-          <Link href="/confirm">
+          <Link href="/confirm/eligible">
             <GradientButton className="flex gap-4 rounded-xl px-20 py-4">
               <SearchIcon /> <p>ตรวจสอบผลการคัดเลือก (ผ่าน)</p>
             </GradientButton>
