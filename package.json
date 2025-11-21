@@ -1,0 +1,36 @@
+{
+  "name": "comcamp36",
+  "private": true,
+  "scripts": {
+    "build": "pnpm with-env turbo build",
+    "dev": "pnpm with-env turbo dev --env-mode=loose",
+    "lint": "turbo lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "lint-staged": "lint-staged",
+    "prepare": "husky",
+    "with-env": "dotenv -e .env --",
+    "db:start": "pnpm supabase start",
+    "db:stop": "pnpm supabase stop"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.6.1",
+    "@commitlint/config-conventional": "^19.6.0",
+    "dotenv-cli": "^8.0.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^15.4.1",
+    "prettier": "^3.3.3",
+    "prettier-plugin-organize-imports": "^4.1.0",
+    "prettier-plugin-tailwindcss": "^0.6.11",
+    "supabase": "^2.6.8",
+    "turbo": "^2.3.3",
+    "typescript": "5.5.4"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@commitlint/types": "^19.5.0",
+    "conventional-changelog-atom": "^5.0.0"
+  }
+}
