@@ -5,14 +5,10 @@ export default function SigninBtn() {
   return (
     <div className="flex flex-col gap-y-2">
       <Link href={`/register`}>
-        <Button className="w-fit p-6 font-bold">
-          สมัคร
-        </Button>
+        <Button className="w-fit p-6 font-bold">Registration Phase</Button>
       </Link>
       <Link href={`/check`}>
-        <Button className="w-fit p-6 font-bold">
-          ประกาศผล
-        </Button>
+        <Button className="w-fit p-6 font-bold">Confirmation Phase</Button>
       </Link>
     </div>
   );
